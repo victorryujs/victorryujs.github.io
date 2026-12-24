@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 — victorryu-shorts</title>
+<meta name="description" content="victorryu-shorts 가 받는 권한 3개와 용도, 토큰 보관 위치, 제3자 제공 여부, 권한 철회 방법">
+<style>
+  :root { color-scheme: light; }
+  body { margin: 0; padding: 2.5rem 1.25rem 4rem;
+         font-family: "Malgun Gothic", "Segoe UI", system-ui, sans-serif;
+         line-height: 1.75; color: #1a1a1a; background: #fff; }
+  main { max-width: 42rem; margin: 0 auto; }
+  h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+  .sub { color: #666; margin: 0 0 2rem; font-size: .95rem; }
+  h2 { font-size: 1.05rem; margin: 2rem 0 .5rem; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .4rem 0; }
+  a { color: #1558b0; }
+  code { background: #f2f2f2; padding: .1rem .3rem; border-radius: 3px;
+         font-size: .9em; word-break: break-all; }
+  table { border-collapse: collapse; width: 100%; margin: .5rem 0 1rem;
+          font-size: .95rem; }
+  th, td { border: 1px solid #e0e0e0; padding: .5rem .6rem; text-align: left;
+           vertical-align: top; }
+  th { background: #fafafa; width: 38%; }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid #e3e3e3;
+           color: #666; font-size: .9rem; }
+  .en { color: #555; font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>개인정보처리방침</h1>
+  <p class="sub">victorryu-shorts · 시행일 2026년 12월 24일</p>
+
+  <p>
+    victorryu-shorts 는 유튜브 채널 <strong>@victorryujs</strong> 운영자 본인이
+    자기 PC에서 실행하는 1인용 도구입니다. 이용자를 모집하지 않고,
+    운영자 외에는 쓰는 사람이 없습니다. 아래는 이 도구의 코드가
+    <strong>실제로 하는 일</strong>만 적은 것입니다.
+  </p>
+
+  <h2>1. 받는 권한 3개와 용도</h2>
+  <table>
+    <tr>
+      <th><code>youtube.upload</code></th>
+      <td>운영자가 만든 영상을 운영자 본인의 채널에 올립니다. 그 외 용도로 쓰지 않습니다.</td>
+    </tr>
+    <tr>
+      <th><code>youtube.readonly</code></th>
+      <td>허용 직후 접속한 계정의 채널 ID를 읽어 @victorryujs 가 맞는지 대조합니다.
+          다른 채널이면 거기서 멈춥니다.</td>
+    </tr>
+    <tr>
+      <th><code>yt-analytics.readonly</code></th>
+      <td>운영자 본인 채널 영상의 조회수, 평균 시청 비율, 평균 시청 시간, 공유 수를 읽습니다.</td>
+    </tr>
+  </table>
+  <p>
+    채널을 수정하거나 삭제할 수 있는 관리 권한
+    (<code>https://www.googleapis.com/auth/youtube</code>)은 <strong>요청하지 않습니다.</strong>
+  </p>
+
+  <h2>2. 저장하는 것과 보관 위치</h2>
+  <ul>
+    <li><strong>OAuth 토큰</strong>(액세스 토큰·리프레시 토큰)을 <strong>운영자 PC 안의 파일 한 개</strong>에만
+        저장합니다. 이 도구에는 서버가 없고, 토큰을 외부로 보내지 않습니다.</li>
+    <li>업로드했을 때 유튜브가 돌려준 응답 기록을 운영자 PC 안의 로그 파일에 남깁니다.
+        기록 목적은 무엇을 언제 올렸는지 운영자가 확인하기 위해서입니다.</li>
+    <li>그 외에 수집하는 개인정보가 없습니다. 이름·연락처·주소·결제정보를 받지도, 저장하지도 않습니다.</li>
+    <li>시청자·구독자 개인을 식별하는 정보는 다루지 않습니다. 읽는 지표는 합계 수치뿐입니다.</li>
+  </ul>
+
+  <h2>3. 제3자 제공</h2>
+  <ul>
+    <li><strong>제3자에게 제공하지 않습니다.</strong> 판매·대여·공유·광고 활용이 없습니다.</li>
+    <li>데이터를 주고받는 곳은 구글의 YouTube Data API 와 YouTube Analytics API <strong>뿐</strong>입니다.
+        분석 도구, 광고 네트워크, 외부 저장소를 쓰지 않습니다.</li>
+    <li>이 웹페이지 두 장에는 쿠키, 추적 스크립트, 외부에서 불러오는 자원이 없습니다.</li>
+  </ul>
+
+  <h2>4. 권한 철회 방법</h2>
+  <ul>
+    <li>구글 계정 설정의
+        <a href="https://myaccount.google.com/permissions">타사 앱 및 서비스</a>
+        에서 victorryu-shorts 를 선택해 <strong>액세스 권한을 삭제</strong>하면 즉시 끊어집니다.</li>
+    <li>이어서 운영자 PC에 저장된 토큰 파일을 지우면 남은 기록도 사라집니다.
+        철회 뒤에는 다시 허용하기 전까지 업로드도 지표 조회도 되지 않습니다.</li>
+  </ul>
+
+  <h2>5. 보유 기간</h2>
+  <p>
+    토큰은 운영자가 지우거나 권한을 철회할 때까지 운영자 PC에만 보관합니다.
+    별도의 보관 서버나 백업본이 없습니다.
+  </p>
+
+  <h2>6. YouTube API 서비스 이용 고지</h2>
+  <p>
+    이 도구는 YouTube API 서비스를 사용합니다. 사용함으로써
+    <a href="https://www.youtube.com/t/terms">YouTube 서비스 약관</a>에 동의하는 것이 되며,
+    구글의 개인정보 처리는
+    <a href="https://policies.google.com/privacy">구글 개인정보처리방침</a>을 따릅니다.
+  </p>
+
+  <h2>7. 변경과 문의</h2>
+  <p>
+    방침이 바뀌면 이 페이지를 고치고 위의 시행일을 함께 고칩니다.<br>
+    문의: <a href="mailto:victorryu.js@gmail.com">victorryu.js@gmail.com</a>
+    (문의 창구는 이 주소 하나입니다.)
+  </p>
+
+  <p class="en">
+    <strong>In English.</strong> victorryu-shorts is a single-user tool run by the
+    owner of the YouTube channel @victorryujs on their own PC. It requests three
+    scopes only: <code>youtube.upload</code> (upload the owner's own videos to the
+    owner's own channel), <code>youtube.readonly</code> (verify the authorised
+    account's channel ID matches @victorryujs), and
+    <code>yt-analytics.readonly</code> (read the owner's own video metrics: views,
+    average view percentage, average view duration, shares). It does not request
+    the channel management scope. OAuth tokens are stored only in a single file on
+    the owner's PC; there is no server and tokens are never transmitted elsewhere.
+    No data is shared with third parties, sold, or used for advertising; the only
+    services contacted are Google's YouTube Data API and YouTube Analytics API.
+    These two web pages set no cookies and load no external resources. Access can
+    be revoked at any time at
+    <a href="https://myaccount.google.com/permissions">Google Account third-party
+    access</a>, after which the local token file can be deleted. Use of this tool
+    is subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of
+    Service</a> and the <a href="https://policies.google.com/privacy">Google
+    Privacy Policy</a>. Contact:
+    <a href="mailto:victorryu.js@gmail.com">victorryu.js@gmail.com</a>.
+  </p>
+
+  <footer>
+    <a href="./">victorryu-shorts 홈</a> · 시행일 2026-12-24
+  </footer>
+</main>
+</body>
+</html>
